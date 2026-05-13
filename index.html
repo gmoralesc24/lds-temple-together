@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mejor Juntos en el Templo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header no-print">
+        <div class="header-container">
+            <h1>Mejor Juntos en el Templo</h1>
+            <p>Clase Especial de Institutos</p>
+        </div>
+    </header>
+
+    <nav class="tabs-nav no-print">
+        <button class="tab-btn active" data-target="tab-crucigrama">Crucigrama (Todos)</button>
+        <button class="tab-btn" data-target="tab-grupos">Grupos (6)</button>
+        <button class="tab-btn" data-target="tab-video">Clase 1 (Video)</button>
+        <button class="tab-btn" data-target="tab-cartilla">Cartilla de Compromiso</button>
+    </nav>
+
+    <main class="main-content">
+        <!-- Pestaña 1: Crucigrama -->
+        <section id="tab-crucigrama" class="tab-pane active">
+            <div class="controls no-print">
+                <h2>Crucigrama General</h2>
+                <div>
+                    <button class="btn btn-print" onclick="window.print()">🖨️ Imprimir / Guardar PDF</button>
+                    <button class="btn btn-clear" onclick="clearCrossword('main')">🗑️ Limpiar Letras</button>
+                </div>
+            </div>
+            <div class="crossword-container" id="cw-main">
+                <img src="Crucigrama_page_1.png" alt="Crucigrama" class="crossword-bg">
+                <!-- Inputs will be injected here via JS -->
+            </div>
+        </section>
+
+        <!-- Pestaña 2: Grupos -->
+        <section id="tab-grupos" class="tab-pane">
+            <div class="controls no-print">
+                <h2>Crucigramas Grupales</h2>
+                <div>
+                    <button class="btn btn-print" onclick="window.print()">🖨️ Imprimir / Guardar PDF</button>
+                    <button class="btn btn-clear" onclick="clearCrossword('groups')">🗑️ Limpiar Todos</button>
+                </div>
+            </div>
+            <div class="groups-grid">
+                <!-- 6 grupos inyectados via JS -->
+            </div>
+        </section>
+
+        <!-- Pestaña 3: Video -->
+        <section id="tab-video" class="tab-pane">
+            <div class="controls no-print">
+                <h2>Mensaje: Hay historias que no deben olvidarse</h2>
+            </div>
+            <div class="video-container">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/1W6WzUfD4Yw" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <!-- Pestaña 4: Cartilla -->
+        <section id="tab-cartilla" class="tab-pane">
+            <div class="controls no-print">
+                <h2>Cartilla de Compromiso</h2>
+                <div>
+                    <button class="btn btn-print" onclick="window.print()">🖨️ Imprimir / Guardar PDF</button>
+                    <button class="btn btn-clear" onclick="clearCartilla()">🗑️ Limpiar</button>
+                </div>
+            </div>
+            <div class="cartilla-container" id="cartilla-main">
+                <img src="cartilla compromiso_page_1.png" alt="Cartilla de Compromiso" class="cartilla-bg">
+                <!-- Inputs will be injected here via JS -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer no-print">
+        <p>© 2026 Área Sudamérica Noroeste. Institutos de Religión.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
